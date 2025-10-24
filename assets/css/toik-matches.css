@@ -1,0 +1,6 @@
+.toik-matches { display: grid; gap: 0.5rem; font-family: inherit; }
+.toik-matches__item { display: flex; justify-content: space-between; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px solid #eee; gap: 1rem; }
+.toik-matches__teams { font-weight: 500; flex: 1; }
+.toik-matches__result { font-weight: bold; color: #2563eb; min-width: 3rem; text-align: center; }
+.toik-matches__when { opacity: 0.8; font-size: 0.95em; white-space: nowrap; }
+.toik-matches__loading, .toik-matches__empty, .toik-matches__error { font-style: italic; opacity: 0.8; }
