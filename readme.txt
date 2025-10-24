@@ -3,7 +3,7 @@ Contributors: bjorn, chatgpt
 Tags: matches, hockey, proxy, shortcode, rest api
 Requires at least: 5.8
 Tested up to: 6.6
-Stable tag: 1.1.1
+Stable tag: 1.2.0
 License: GPLv2 or later
 
 Server-side proxy + shortcodes for displaying upcoming and completed hockey matches. Avoids CORS by fetching upstream on the server.
@@ -45,6 +45,12 @@ The plugin exposes two REST endpoints:
 Caching: Upstream responses are cached for 120 seconds.
 
 == Changelog ==
+
+= 1.2.0 =
+* Changed completed matches to highlight winning team in green instead of arena highlighting
+* Winning team is automatically determined by parsing the match result score
+* Draws (equal scores) are not highlighted
+* Improved visual feedback for match outcomes
 
 = 1.1.1 =
 * Added arena name (activityAreaName) display to all matches

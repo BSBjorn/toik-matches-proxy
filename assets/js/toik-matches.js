@@ -58,12 +58,22 @@
             const awayTeam = m.awayteamOrgName || m.awayteam || "Bortelag";
             const result = m.matchResult?.matchEndResult || "-";
             const arena = m.activityAreaName || "";
-            const isHomeGame = arena === "Tønsberg Ishall";
-            const itemClass = isHomeGame
-              ? "toik-matches__item toik-matches__item--home"
-              : "toik-matches__item";
-            return `<div class="${itemClass}">
-              <span class="toik-matches__teams"><strong>${homeTeam}</strong> vs <strong>${awayTeam}</strong></span>
+
+            // Determine winner from matchResult goals
+            const homeGoals = m.matchResult?.homeGoals;
+            const awayGoals = m.matchResult?.awayGoals;
+            const homeWinner =
+              homeGoals != null && awayGoals != null && homeGoals > awayGoals;
+            const awayWinner =
+              homeGoals != null && awayGoals != null && awayGoals > homeGoals;
+
+            const homeClass = homeWinner ? "toik-matches__team--winner" : "";
+            const awayClass = awayWinner ? "toik-matches__team--winner" : "";
+
+            return `<div class="toik-matches__item">
+              <span class="toik-matches__teams">
+                <strong class="${homeClass}">${homeTeam}</strong> vs <strong class="${awayClass}">${awayTeam}</strong>
+              </span>
               <span class="toik-matches__result">${result}</span>
               <span class="toik-matches__arena">${arena}</span>
               <span class="toik-matches__when">${date}</span>

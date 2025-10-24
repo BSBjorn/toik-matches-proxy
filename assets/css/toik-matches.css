@@ -21,6 +21,10 @@
   font-weight: 500;
   flex: 1;
 }
+.toik-matches__team--winner {
+  color: #16a34a;
+  font-weight: 600;
+}
 .toik-matches__result {
   font-weight: bold;
   color: #2563eb;

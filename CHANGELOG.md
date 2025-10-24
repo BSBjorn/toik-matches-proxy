@@ -1,5 +1,44 @@
 # TOIK Matches Proxy - Changelog
 
+## Version 1.2.0
+
+### New Features
+
+#### Winning Team Highlighting for Completed Matches
+
+- Winning teams are now highlighted in green color for completed matches
+- Automatically parses the match result score to determine the winner
+- No highlighting applied for draws (equal scores)
+- Visual weight increased (bolder font) for winning team names
+- Removed arena highlighting to keep focus on match outcomes
+
+### Technical Changes
+
+**Frontend (JavaScript):**
+
+- `toik-matches.js`:
+  - Added score parsing logic to extract home and away scores from `matchResult.matchEndResult`
+  - Added winner detection algorithm comparing scores
+  - Applies `.toik-matches__team--winner` class to winning team names
+  - Removed home game highlighting from completed matches
+
+**Styling (CSS):**
+
+- `toik-matches.css`:
+  - Added `.toik-matches__team--winner` styling (green color `#16a34a`, increased font weight)
+  - Removed `.toik-matches__item--home` background from completed matches
+
+## Version 1.1.1
+
+### New Features
+
+#### Arena Display with Home Game Highlighting
+
+- Added arena name (`activityAreaName`) to all match displays
+- Home games at "Tønsberg Ishall" are visually highlighted with light blue background
+- Home games have enhanced arena text styling
+- Arena name appears between teams and date/time information
+
 ## Version 1.1.0
 
 ### New Features
@@ -28,22 +67,6 @@
 
 - Changed date format from locale-based to Norwegian standard: `dd.mm.yyyy`
 - Example: `15.11.2025` instead of `Nov 15, 2025`
-
-#### Task 4: Display Match Start Time
-
-- Added start time display for upcoming matches
-- Format: `dd.mm.yyyy kl. HH:MM`
-- Example: `15.11.2025 kl. 18:00`
-- Controlled by `show_time` attribute (default: enabled)
-- Properly formats `matchStartTime` field (e.g., 1800 → 18:00)
-
-#### Task 5: Arena Display with Home Game Highlighting
-
-- Added arena name (`activityAreaName`) to all match displays
-- Home games at "Tønsberg Ishall" are visually highlighted
-- Home games have a light blue background and enhanced arena text styling
-- Arena name appears between teams and date/time information
-- Consistent formatting across both shortcodes
 
 #### Task 4: Display Match Start Time
 

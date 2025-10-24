@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TOIK Matches Proxy
  * Description: Server-side proxy + shortcodes for displaying upcoming and completed matches from the TournamentMatches API (avoids CORS). Use [toik_matches] and [toik_completed_matches].
- * Version: 1.1.1
+ * Version: 1.2.0
  * Author: Bjørn + ChatGPT
  * License: GPLv2 or later
  * Requires at least: 5.8
@@ -11,7 +11,7 @@
 
 if (!defined('ABSPATH')) { exit; }
 
-define('TOIK_MATCHES_PROXY_VERSION', '1.1.1');
+define('TOIK_MATCHES_PROXY_VERSION', '1.2.0');
 define('TOIK_MATCHES_PROXY_DIR', plugin_dir_path(__FILE__));
 define('TOIK_MATCHES_PROXY_URL', plugin_dir_url(__FILE__));
 
