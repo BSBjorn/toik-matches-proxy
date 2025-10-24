@@ -3,7 +3,7 @@ Contributors: bjorn, chatgpt
 Tags: matches, hockey, proxy, shortcode, rest api
 Requires at least: 5.8
 Tested up to: 6.6
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 
 Server-side proxy + shortcodes for displaying upcoming and completed hockey matches. Avoids CORS by fetching upstream on the server.
@@ -45,6 +45,11 @@ The plugin exposes two REST endpoints:
 Caching: Upstream responses are cached for 120 seconds.
 
 == Changelog ==
+
+= 1.1.1 =
+* Added arena name (activityAreaName) display to all matches
+* Home games at "Tønsberg Ishall" are now visually highlighted with light blue background
+* Improved layout with better spacing for arena information
 
 = 1.1.0 =
 * Added new shortcode for completed matches with results

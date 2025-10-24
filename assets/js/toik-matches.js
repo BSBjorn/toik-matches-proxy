@@ -57,9 +57,15 @@
             const homeTeam = m.hometeamOrgName || m.hometeam || "Hjemmelag";
             const awayTeam = m.awayteamOrgName || m.awayteam || "Bortelag";
             const result = m.matchResult?.matchEndResult || "-";
-            return `<div class="toik-matches__item">
+            const arena = m.activityAreaName || "";
+            const isHomeGame = arena === "Tønsberg Ishall";
+            const itemClass = isHomeGame
+              ? "toik-matches__item toik-matches__item--home"
+              : "toik-matches__item";
+            return `<div class="${itemClass}">
               <span class="toik-matches__teams"><strong>${homeTeam}</strong> vs <strong>${awayTeam}</strong></span>
               <span class="toik-matches__result">${result}</span>
+              <span class="toik-matches__arena">${arena}</span>
               <span class="toik-matches__when">${date}</span>
             </div>`;
           })
@@ -72,8 +78,14 @@
             const homeTeam = m.hometeamOrgName || m.hometeam || "Hjemmelag";
             const awayTeam = m.awayteamOrgName || m.awayteam || "Bortelag";
             const when = showTime && time ? `${date} kl. ${time}` : date;
-            return `<div class="toik-matches__item">
+            const arena = m.activityAreaName || "";
+            const isHomeGame = arena === "Tønsberg Ishall";
+            const itemClass = isHomeGame
+              ? "toik-matches__item toik-matches__item--home"
+              : "toik-matches__item";
+            return `<div class="${itemClass}">
               <span class="toik-matches__teams"><strong>${homeTeam}</strong> vs <strong>${awayTeam}</strong></span>
+              <span class="toik-matches__arena">${arena}</span>
               <span class="toik-matches__when">${when}</span>
             </div>`;
           })

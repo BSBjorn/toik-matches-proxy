@@ -28,6 +28,21 @@
 
 - Changed date format from locale-based to Norwegian standard: `dd.mm.yyyy`
 - Example: `15.11.2025` instead of `Nov 15, 2025`
+
+#### Task 4: Display Match Start Time
+
+- Added start time display for upcoming matches
+- Format: `dd.mm.yyyy kl. HH:MM`
+- Example: `15.11.2025 kl. 18:00`
+- Controlled by `show_time` attribute (default: enabled)
+- Properly formats `matchStartTime` field (e.g., 1800 → 18:00)
+
+#### Task 5: Arena Display with Home Game Highlighting
+
+- Added arena name (`activityAreaName`) to all match displays
+- Home games at "Tønsberg Ishall" are visually highlighted
+- Home games have a light blue background and enhanced arena text styling
+- Arena name appears between teams and date/time information
 - Consistent formatting across both shortcodes
 
 #### Task 4: Display Match Start Time
